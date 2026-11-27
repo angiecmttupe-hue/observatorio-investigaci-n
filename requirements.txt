@@ -1,0 +1,14 @@
+streamlit
+gdown
+pandas
+numpy
+scipy
+statsmodels
+linearmodels
+geopandas
+mapclassify
+libpysal
+esda
+matplotlib
+seaborn
+plotly
